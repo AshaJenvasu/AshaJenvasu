@@ -1,16 +1,44 @@
 # Hi there, I'm Asha (Chaiyawat) 👋
-### 🚀 Software Developer | APU Japan Graduate | 🌱 Lifelong Learner
 
-I am a self-taught Software Developer building toward full-stack proficiency — with a solid foundation in modern frontend technologies and hands-on backend experience in Go and PostgreSQL. Coming from a multicultural background (graduated from APU Japan), I thrive in diverse environments and love tackling new technical challenges. Currently designing and building a full-stack portfolio project from the ground up — database design through deployment — while co-founding a travel-tech startup on the side.
+### 🚀 Junior Full-Stack Developer (TypeScript) | 🎓 APU Japan Graduate | 🌱 Lifelong Learner
+
+I'm a self-taught developer who likes owning a feature end-to-end, from database design to deployment. I studied International Management at Ritsumeikan APU, lived in Japan for 4 years, and completed the Generation Thailand web development bootcamp in 2026. I'm open to developer roles in Thailand, with a long-term goal of working as a software engineer in Japan.
+
+---
+
+### 🔭 Projects
+
+**💰 [Money Management App](https://github.com/AshaJenvasu/TS_Money_Management_App)** · [Live demo](https://clientts-money-management-app-wz4c.vercel.app/)
+
+A personal finance app for wallets, transactions and an investment portfolio with real-time crypto prices. Built solo.
+
+- React, Hono on Bun, Prisma, PostgreSQL, Redis
+- Auth hardening, rate limiting and price caching
+- Tested with Vitest and Playwright, deployed on Vercel and Render
+
+**🔮 MBTI Test, Anime Style** *(in development)*
+
+A magic-academy personality test with a gacha-style result reveal and 16 characters.
+
+- Next.js, Hono, Drizzle, PostgreSQL, Better Auth
+- Designed with Domain-Driven Design
+
+---
+
+### 💼 Experience
+
+- **Software Developer Intern**, Aquila Studio Thailand *(Sep – Dec 2026)*
+- **Solution Developer**, GET DIGITAL SOLUTIONS Thailand *(Jul – Sep 2026)*
+- **Market Research Intern**, Edith Grove, Tokyo *(Oct – Dec 2025)*
+- **Co-founder & COO**, [Animemaps](https://animemaps.com) *(2020 – present)*: an anime travel platform for international fans visiting Japan. I grew its Reddit community from 150 to 1,743 members (+1,062% in 11 months) and manage Google Play releases for the mobile app.
 
 ---
 
 ### 💪 Core Strengths
 
-- **Fast Learner & Adaptable** — Transitioned from Management (APU Japan) into Software Development through self-study and an intensive MERN bootcamp, and am now expanding independently into Go, PostgreSQL, and database/system design.
-- **Entrepreneurial Mindset** — Co-founded [Animemaps.com](https://animemaps.com), an anime-focused travel platform helping international fans discover events in Japan; grew the community by 375% in 4 months and am now building its React Native mobile app.
-- **Collaborative Leader** — Elected Cohort Leader of 40+ students; served as Scrum Master on a 6-person team building Creative Market, a full-stack MERN e-commerce platform.
-- **Multicultural Communicator** — Studied alongside 90+ nationalities at APU Japan; professional English (TOEIC 875) and Japanese (**JLPT N2 — passed** 🎉).
+- **Fast Learner** — moved from Management into Software Development through self-study and a bootcamp
+- **Collaborative Leader** — elected Cohort Leader of 40+ students, mentored a junior bootcamp cohort, and served as Scrum Master on a 6-person team
+- **Trilingual** — Thai (native), English (TOEIC 875), Japanese (**JLPT N2**)
 
 ---
 
@@ -18,36 +46,35 @@ I am a self-taught Software Developer building toward full-stack proficiency —
 
 **Frontend**
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,vite)](https://skillicons.dev)
 
-**Backend — current focus**
+**Backend & Database**
 
-[![My Skills](https://skillicons.dev/icons?i=go,postgres)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=bun,prisma,postgres,redis)](https://skillicons.dev)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white)
 
-**Backend — prior project experience**
+**Also used in team projects**
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
+[![Team projects](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
 
-**Tools**
+**Testing, DevOps & Tools**
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,figma)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=vitest,docker,githubactions,vercel,git,github,figma,postman)](https://skillicons.dev)
 
 ---
 
-### 🔭 What I'm currently working on
+### 📚 Currently Learning
 
-- 💰 Building a full-stack **Money Management App** solo — PostgreSQL + Go/Fiber backend (JWT auth, dynamic wallets, investment portfolio tracking), with a React + TypeScript frontend planned next
-- 📱 Building **Animemaps**'s mobile app with React Native + Expo — including monetization strategy and Google Play Store submission
-- 🎯 Actively job hunting for Junior Software Developer roles, with Japan as a long-term goal
+- 🎓 Harvard's CS50x
+- 🧩 Data Structures & Algorithms in TypeScript
+- 🧪 Test-Driven Development
+- 📝 Preparing for the FE (Fundamental IT Engineer) exam in 2027
 
 ---
 
 ### 📫 Let's Connect!
-[![My Skills](https://skillicons.dev/icons?i=gmail)](mailto:chaiyawatjenvasu@gmail.com)
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/chaiyawat-jenvasu/)
 
----
+[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:chaiyawatjenvasu@gmail.com)
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/chaiyawat-jenvasu/)
 
-<div align="center">
-  <i>👇 Feel free to explore my repositories below to see my projects and coding journey in action. Thank you for stopping by! 🚀</i>
-</div>
+🌐 [Portfolio](https://asha-portfolio-blue.vercel.app)
