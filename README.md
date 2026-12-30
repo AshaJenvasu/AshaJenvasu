@@ -1,6 +1,6 @@
 # Hi there, I'm Asha (Chaiyawat) 👋
 
-### 🚀 Junior Full-Stack Developer (TypeScript) | 🎓 APU Japan Graduate | 🌱 Lifelong Learner
+### 🚀 Junior Full-Stack Developer | 🎓 APU Japan Graduate | 🌱 Lifelong Learner
 
 I'm a self-taught developer who likes owning a feature end-to-end, from database design to deployment. I studied International Management at Ritsumeikan APU, lived in Japan for 4 years, and completed the Generation Thailand web development bootcamp in 2026. I'm open to developer roles in Thailand, with a long-term goal of working as a software engineer in Japan.
 
